@@ -1,0 +1,1 @@
+Cần viết tool cập nhật ID các ứng dụng có sẵn trong hệ thống để phục vụ việc checkupdate, cài mới đã có sẵn trong CSDL mẫu
